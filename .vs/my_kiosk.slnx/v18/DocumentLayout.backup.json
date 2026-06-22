@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aa1bb\\Downloads\\my_kiosk\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06015CF6-6556-09C6-A51B-B2232F727BE8}|my_kiosk.csproj|c:\\users\\aa1bb\\downloads\\my_kiosk\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06015CF6-6556-09C6-A51B-B2232F727BE8}|my_kiosk.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06015CF6-6556-09C6-A51B-B2232F727BE8}|my_kiosk.csproj|c:\\users\\aa1bb\\downloads\\my_kiosk\\receipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06015CF6-6556-09C6-A51B-B2232F727BE8}|my_kiosk.csproj|solutionrelative:receipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06015CF6-6556-09C6-A51B-B2232F727BE8}|my_kiosk.csproj|C:\\Users\\aa1bb\\Downloads\\my_kiosk\\receipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{06015CF6-6556-09C6-A51B-B2232F727BE8}|my_kiosk.csproj|solutionrelative:receipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06015CF6-6556-09C6-A51B-B2232F727BE8}|my_kiosk.csproj|c:\\users\\aa1bb\\downloads\\my_kiosk\\confirmreceipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06015CF6-6556-09C6-A51B-B2232F727BE8}|my_kiosk.csproj|solutionrelative:confirmreceipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06015CF6-6556-09C6-A51B-B2232F727BE8}|my_kiosk.csproj|c:\\users\\aa1bb\\downloads\\my_kiosk\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06015CF6-6556-09C6-A51B-B2232F727BE8}|my_kiosk.csproj|solutionrelative:payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06015CF6-6556-09C6-A51B-B2232F727BE8}|my_kiosk.csproj|C:\\Users\\aa1bb\\Downloads\\my_kiosk\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{06015CF6-6556-09C6-A51B-B2232F727BE8}|my_kiosk.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Receipt.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\aa1bb\\Downloads\\my_kiosk\\Receipt.cs",
+              "RelativeDocumentMoniker": "Receipt.cs",
+              "ToolTip": "C:\\Users\\aa1bb\\Downloads\\my_kiosk\\Receipt.cs [Design]",
+              "RelativeToolTip": "Receipt.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T03:57:45.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Receipt.cs",
+              "DocumentMoniker": "C:\\Users\\aa1bb\\Downloads\\my_kiosk\\Receipt.cs",
+              "RelativeDocumentMoniker": "Receipt.cs",
+              "ToolTip": "C:\\Users\\aa1bb\\Downloads\\my_kiosk\\Receipt.cs",
+              "RelativeToolTip": "Receipt.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwB4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T04:07:38.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConfirmReceipt.cs",
+              "DocumentMoniker": "C:\\Users\\aa1bb\\Downloads\\my_kiosk\\ConfirmReceipt.cs",
+              "RelativeDocumentMoniker": "ConfirmReceipt.cs",
+              "ToolTip": "C:\\Users\\aa1bb\\Downloads\\my_kiosk\\ConfirmReceipt.cs",
+              "RelativeToolTip": "ConfirmReceipt.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAywCQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T03:24:05.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\aa1bb\\Downloads\\my_kiosk\\Payment.cs",
+              "RelativeDocumentMoniker": "Payment.cs",
+              "ToolTip": "C:\\Users\\aa1bb\\Downloads\\my_kiosk\\Payment.cs",
+              "RelativeToolTip": "Payment.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAkwKgAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:35:09.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\aa1bb\\Downloads\\my_kiosk\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\aa1bb\\Downloads\\my_kiosk\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T02:48:28.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "C:\\Users\\aa1bb\\Downloads\\my_kiosk\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\KSJ_C#\\my_kiosk\\Form1.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "..\\..\\..\\..\\KSJ_C#\\my_kiosk\\Form1.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T03:11:26.263Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
